@@ -3,10 +3,10 @@ import smtplib
 
 LONGITUDE = 77.272716
 LATITUDE = 28.639562
-API_KEY = "d99bf83f3ff030ba11b7c3f2ee86f4eb"
+API_KEY = "Your_API_key"
 
-me_email = "mnakhtar81@gmail.com"
-passwd = "ujtf cyxf wijr krkp"
+me_email = "Your_email_id"
+passwd = "Your_generated_password"
 
 parameter = {
     "lat": LATITUDE,
